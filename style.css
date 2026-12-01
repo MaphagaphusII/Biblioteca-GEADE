@@ -182,3 +182,27 @@ h3 {
         height: 90px;
     }
 }
+
+
+/* Capas dos livros */
+
+.capa-livro {
+    text-align: center;
+    margin: 30px auto;
+}
+
+.capa-livro img {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    margin: 0 auto;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.capa-livro figcaption {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #555;
+}
