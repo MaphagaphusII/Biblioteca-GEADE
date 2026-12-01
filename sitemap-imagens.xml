@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+    xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+    xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+    <url>
+        <loc>https://maphagaphusii.github.io/Biblioteca-GEADE/01-Cosmologia-da-Consciencia/index.html</loc>
+        <image:image>
+            <image:loc>https://maphagaphusii.github.io/Biblioteca-GEADE/imagens/capas/cosmologia-da-consciencia.png</image:loc>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://maphagaphusii.github.io/Biblioteca-GEADE/02-Mediunidade/index.html</loc>
+        <image:image>
+            <image:loc>https://maphagaphusii.github.io/Biblioteca-GEADE/imagens/capas/mediunidade.png</image:loc>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://maphagaphusii.github.io/Biblioteca-GEADE/03-Corpos-Espirituais/index.html</loc>
+        <image:image>
+            <image:loc>https://maphagaphusii.github.io/Biblioteca-GEADE/imagens/capas/corpos-espirituais.png</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://maphagaphusii.github.io/Biblioteca-GEADE/imagens/capas/perispirito.png</image:loc>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://maphagaphusii.github.io/Biblioteca-GEADE/04-Reencarnacao/index.html</loc>
+        <image:image>
+            <image:loc>https://maphagaphusii.github.io/Biblioteca-GEADE/imagens/capas/reencarnacao.png</image:loc>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://maphagaphusii.github.io/Biblioteca-GEADE/05-Interface-Espirito-Materia/index.html</loc>
+        <image:image>
+            <image:loc>https://maphagaphusii.github.io/Biblioteca-GEADE/imagens/capas/interface-espirito-materia.png</image:loc>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://maphagaphusii.github.io/Biblioteca-GEADE/06-Mecanica-do-pensamento/index.html</loc>
+        <image:image>
+            <image:loc>https://maphagaphusii.github.io/Biblioteca-GEADE/imagens/capas/mecanica-do-pensamento.png</image:loc>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://maphagaphusii.github.io/Biblioteca-GEADE/07-Estrutura-do-Mundo-Espiritual/index.html</loc>
+        <image:image>
+            <image:loc>https://maphagaphusii.github.io/Biblioteca-GEADE/imagens/capas/estrutura-mundo-espiritual.jpeg</image:loc>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://maphagaphusii.github.io/Biblioteca-GEADE/08-Compendio-das-Leis-Espirituais/index.html</loc>
+        <image:image>
+            <image:loc>https://maphagaphusii.github.io/Biblioteca-GEADE/imagens/capas/compendio-das-leis-espirituais.png</image:loc>
+        </image:image>
+    </url>
+
+</urlset>
