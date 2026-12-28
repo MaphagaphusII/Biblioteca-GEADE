@@ -69,8 +69,15 @@
         </image:image>
     </url>
 
-  <url>
+    <url>
         <loc>https://maphagaphusii.github.io/Biblioteca-GEADE/10-Psicologia-da-Reencarnacao/index.html</loc>
+    </url>
+
+    <url>
+        <loc>https://maphagaphusii.github.io/Biblioteca-GEADE/11-alem-da-terra/index.html</loc>
+        <image:image>
+            <image:loc>https://maphagaphusii.github.io/Biblioteca-GEADE/imagens/capas/al%C3%A9m-da-terra-espiritismo-ufologia.png</image:loc>
+        </image:image>
     </url>
 
 </urlset>
